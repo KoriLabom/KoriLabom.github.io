@@ -1,26 +1,20 @@
-# KoriLabom.github.io
+# Buscador de pasajes Smiles (millas)
 
-My personal landing site. Lives at **https://korilabom.github.io**.
+Herramienta personal para buscar pasajes con millas en **Smiles** (programa de GOL).
 
-Hub for:
-- Free Claude Code skills I publish ([skillsmith-starter](https://github.com/KoriLabom/skillsmith-starter), [indie-saas-toolkit](https://github.com/KoriLabom/indie-saas-toolkit), [claude-code-skills-collection](https://github.com/KoriLabom/claude-code-skills-collection))
-- The paid Indie SaaS Launch Pack on Payhip
-- Tip jar via Mercado Pago
+Se construye en dos etapas:
 
-Single file (`index.html`), static, no build step. Served by GitHub Pages.
+1. **CLI de Smiles** generado con [Printing Press](https://github.com/mvanhorn/cli-printing-press)
+   a partir de un HAR capturado del navegador (Smiles no tiene API pública).
+2. **App en Python 3.12** que usa ese CLI por debajo, busca en **aeropuertos cercanos**,
+   junta los resultados y permite **filtrar** por millas, clase, escalas, horario, duración y aerolínea.
 
-## Built with
+> 🚧 En construcción. Estado actual: **FASE 0** (setup + captura de HAR).
+> Mirá **[`SETUP.md`](./SETUP.md)** para instalar el generador y capturar el HAR.
 
-- Nothing — just HTML + inline CSS
+## Estructura (en progreso)
 
-## Run locally
-
-Double-click `index.html` or:
-```bash
-python -m http.server 8000
-# open http://localhost:8000
 ```
-
-## Tip jar
-
-If any of the free resources here helped: Mercado Pago alias `mateo.labombarda` 🙏
+capturas/      # acá va tu smiles.har (NO se versiona — es secreto)
+SETUP.md       # instalación, captura de HAR, manejo de credenciales
+```

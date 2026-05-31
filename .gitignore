@@ -1,0 +1,28 @@
+# === SECRETOS — NUNCA versionar ===
+# El HAR de Smiles puede contener cookies/tokens de sesión.
+capturas/*.har
+capturas/*.HAR
+
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# === Editor / SO ===
+.DS_Store
+.idea/
+.vscode/
+
+# === Salidas del CLI generado (binarios, no van al repo) ===
+/smiles-cli/bin/
+*.exe
